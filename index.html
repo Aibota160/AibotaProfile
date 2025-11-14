@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <button class="burger-menu" id="burgerMenu" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#interests">Интересы</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#testimonials">Отзывы</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="about-container">
+                <div class="about-image">
+                    <div class="photo-placeholder"></div>
+                </div>
+                <div class="about-content">
+                    <h1>Обо мне</h1>
+                    <p>Здесь будет информация о вас, ваших навыках и опыте. Расскажите о своем профессиональном пути, достижениях и увлечениях.</p>
+                    <p>Добавьте больше деталей о вашей специализации, образовании и профессиональных интересах.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2>Навыки</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-icon">ОТ</div>
+                    <div class="skill-name">Ответственность</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="95" style="width: 0%"></div>
+                    </div>
+                    <div class="skill-level">95%</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">БО</div>
+                    <div class="skill-name">Быстрое обучение</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="90" style="width: 0%"></div>
+                    </div>
+                    <div class="skill-level">90%</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">КО</div>
+                    <div class="skill-name">Коммуникабельность</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="88" style="width: 0%"></div>
+                    </div>
+                    <div class="skill-level">88%</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">ОР</div>
+                    <div class="skill-name">Организованность</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="92" style="width: 0%"></div>
+                    </div>
+                    <div class="skill-level">92%</div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">КОМ</div>
+                    <div class="skill-name">Умение работать в команде</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="85" style="width: 0%"></div>
+                    </div>
+                    <div class="skill-level">85%</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="interests" class="section">
+            <h2>Интересы</h2>
+            <div class="interests-container">
+                <div class="interest-card">
+                    <div class="interest-icon">💃</div>
+                    <div class="interest-name">Танцы</div>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">🎬</div>
+                    <div class="interest-name">Фильмы</div>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">📚</div>
+                    <div class="interest-name">Книги</div>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">🎵</div>
+                    <div class="interest-name">Музыка</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>Проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Проект 1</h3>
+                    <p>Описание проекта и используемых технологий. Краткое описание результатов и достижений.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Проект 2</h3>
+                    <p>Описание проекта и используемых технологий. Краткое описание результатов и достижений.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Проект 3</h3>
+                    <p>Описание проекта и используемых технологий. Краткое описание результатов и достижений.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="section">
+            <h2>Отзывы</h2>
+            <div class="testimonials-container">
+                <div class="testimonials-slider">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"Отличный специалист! Работа выполнена качественно и в срок. Очень ответственный подход к делу и внимательность к деталям. Рекомендую!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">АС</div>
+                            <div class="testimonial-info">
+                                <div class="testimonial-name">Анна Смирнова</div>
+                                <div class="testimonial-role">Клиент</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"Приятно работать в команде с таким профессионалом. Всегда готов помочь, быстро обучается новым технологиям и предлагает интересные решения."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">МП</div>
+                            <div class="testimonial-info">
+                                <div class="testimonial-name">Михаил Петров</div>
+                                <div class="testimonial-role">Коллега</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"Высокий уровень коммуникации и организации работы. Проект был завершён раньше срока, все требования учтены. Очень довольна результатом!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">ЕК</div>
+                            <div class="testimonial-info">
+                                <div class="testimonial-name">Елена Козлова</div>
+                                <div class="testimonial-role">Клиент</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" aria-label="Предыдущий отзыв">‹</button>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="slider-btn next-btn" aria-label="Следующий отзыв">›</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section">
+            <h2>Контакты</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Портфолио. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
