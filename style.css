@@ -363,8 +363,10 @@ main {
 /* Блок "Проекты" */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
 }
 
 .project-card {
@@ -401,6 +403,16 @@ main {
     color: var(--text-light);
     font-size: 0.95rem;
     line-height: 1.6;
+    margin-bottom: 0.75rem;
+}
+
+.project-achievement {
+    color: var(--primary-color);
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-color);
 }
 
 /* Блок "Отзывы" */
